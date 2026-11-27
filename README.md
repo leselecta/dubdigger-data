@@ -1,6 +1,6 @@
 # Dub Digger dataset
 
-This is the standalone database behind [dubdigger.com](https://dubdigger.com).
+This is the [standalone database](https://github.com/leselecta/dubdigger-data/releases) behind [dubdigger.com](https://dubdigger.com).
 
 Dub Digger is a web tool for digging, a curated database centred on dub techno, deep, ambient and experimental artists and labels, based on Discogs data. On the site you type a name, see who they worked with and what labels they released on, then click any of those and keep going. Here you get the same map as a single SQLite file, so you can walk it your own way.
 
