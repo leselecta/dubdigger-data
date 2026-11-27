@@ -19,7 +19,7 @@ It's 200 MB as SQLite, 70 MB compressed.
 
 I'm not guaranteeing that this will be regularly updated monthly, but I will do my best to always provide the latest version available.
 
-## How the corpus is drawn
+## How the corpus is put together
 
 In short, so the tables make sense to you:
 
@@ -113,7 +113,7 @@ The schema may change from one dump to the next. I'll say so in the release note
 
 The dataset is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Use it, change it, build on it, just not commercially, and please credit it as:
 
-> Dub Digger dataset by Simone Ferraro (dubdigger.com), built from Discogs data.
+> Dub Digger dataset by Simone Ferraro (simoneferraro.co.uk), built from Discogs data.
 
 The Discogs data underneath is CC0, and the full dump is free to download from [Discogs](https://data.discogs.com/). Dub Digger is not affiliated with or endorsed by Discogs.
 
