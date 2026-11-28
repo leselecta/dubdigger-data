@@ -15,7 +15,7 @@ One file per Discogs monthly dump, attached to the [releases](https://github.com
 - **3,975,224 collaborations**, ranked by how many releases two artists share.
 - **1,207,616 artist and label links**, with release counts and the years active.
 
-It's 200 MB as SQLite, 70 MB compressed.
+It's 200 MB as SQLite, 70 MB compressed. It's also on [Hugging Face](https://huggingface.co/datasets/Simone-ferraro/dubdigger), as Parquet files you can browse online.
 
 I'm not guaranteeing that this will be regularly updated monthly, but I will do my best to always provide the latest version available.
 
